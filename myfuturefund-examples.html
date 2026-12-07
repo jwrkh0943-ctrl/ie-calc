@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<title>Three salaries in MyFutureFund: what goes in weekly, yearly and by 66</title>
+<meta name="description" content="€29,432, €50,000 and €90,000 of gross pay through the 1.5 / 1.5 / 0.5 contribution, the €80,000 cap in practice, and what the pot is projected to reach under stated assumptions.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f4c81">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f4c81'/%3E%3Ctext x='32' y='44' font-size='25' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EIE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+@media(max-width:420px){
+  .result-tbl{font-size:12.4px}
+  .result-tbl th,.result-tbl td{padding:8px 4px}
+  .result-tbl small{font-size:10.6px}
+  .result-tbl td.r{white-space:nowrap}
+  .kpi dd{font-size:16px}
+}
+</style>
+<style>
+/* guide pages: minimal additions, safe on every subsite */
+.g-hero{padding:34px 0 6px}
+.g-hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.18;letter-spacing:-.02em;margin:.28em 0 .4em}
+.g-hero .lede{font-size:17px;line-height:1.62;max-width:62ch}
+.g-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.g-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55;display:inline-block}
+.g-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.g-nav a{display:inline-block;font-size:13px;font-weight:650;text-decoration:none;border:1px solid rgba(128,128,128,.4);border-radius:999px;padding:7px 13px;color:inherit}
+.g-nav a[aria-current="page"]{background:rgba(128,128,128,.14);font-weight:800}
+.g-sec{padding:26px 0 8px;border-top:1px solid rgba(128,128,128,.22);margin-top:26px}
+.g-sec h2{font-size:clamp(21px,3vw,27px);line-height:1.25;letter-spacing:-.01em;margin:0 0 .5em}
+.g-sec h3{font-size:17.5px;margin:1.5em 0 .4em}
+.g-sec p,.g-sec li{line-height:1.72;font-size:16px}
+.g-sec p{margin:.7em 0}
+.g-prose{max-width:74ch}
+.g-tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+.g-tbl th,.g-tbl td{border:1px solid rgba(128,128,128,.32);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.5}
+.g-tbl th{background:rgba(128,128,128,.10);font-weight:750}
+.g-tbl td.r,.g-tbl th.r{text-align:right;font-variant-numeric:tabular-nums}
+.g-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.g-note{border-left:4px solid currentColor;background:rgba(128,128,128,.07);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px 0;font-size:15px;line-height:1.65}
+.g-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0}
+.g-kv>div{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:12px 14px}
+.g-kv .t{font-size:11.5px;font-weight:750;letter-spacing:.05em;text-transform:uppercase;opacity:.75}
+.g-kv .v{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.g-kv .n{font-size:12.5px;opacity:.8;margin-top:3px;line-height:1.45}
+.g-faq detail,.g-faq details{border-bottom:1px solid rgba(128,128,128,.25);padding:12px 0}
+.g-faq summary{font-weight:700;cursor:pointer;font-size:16px;line-height:1.45}
+.g-faq details p{margin:.55em 0 0;font-size:15.5px;line-height:1.68}
+.g-src{list-style:none;padding:0;margin:12px 0}
+.g-src li{padding:9px 0 9px 0;border-bottom:1px dashed rgba(128,128,128,.3);font-size:14.5px;line-height:1.6}
+.g-src a{word-break:break-word}
+.g-small{font-size:13px;line-height:1.6;opacity:.82}
+.g-cta{display:inline-block;margin:6px 8px 0 0;padding:11px 18px;border-radius:999px;background:currentColor;text-decoration:none;font-weight:750;font-size:15px}
+.g-cta span{color:#fff;mix-blend-mode:normal}
+.g-step{counter-reset:s;list-style:none;padding:0;margin:12px 0}
+.g-step>li{position:relative;padding:0 0 14px 42px;counter-increment:s;font-size:15.5px;line-height:1.65}
+.g-step>li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:rgba(128,128,128,.16);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
+</style>
+</head>
+<body>
+
+<a class="skip" href="./#calc">Skip to the calculator</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">IE</span><span class="full">FutureFund Lab IE</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#calc" aria-current="page">Calculator</a>
+      <a href="./#rates" class="opt">Rates</a>
+      <a href="./#rules" class="opt">Rules</a>
+      <a href="./#faq">FAQ</a>
+      <a href="./#sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+<div class="wrap">
+<section class="g-hero">
+  <span class="g-eyebrow"><span class="dot"></span>Ireland · Worked examples · 7 December 2026</span>
+  <h1>Three salaries, three contributions</h1>
+  <p class="lede">The arithmetic of MyFutureFund is simple — three percentages of gross pay — but the cap and the phase-in make the annual figure differ from what people expect. These examples use the engine behind the <a href="./">calculator</a>.</p>
+  <nav class="g-nav" aria-label="Guide pages">
+    <a href="./">Calculator</a>
+    <a href="./myfuturefund-guide.html">Guide</a>
+    <a href="./myfuturefund-examples.html" aria-current="page">Worked examples</a>
+    <a href="./myfuturefund-faq.html">FAQ</a>
+  </nav>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Case 1 — €29,432: the government's own example, checked</h2>
+  <p>A 25-year-old working full time on the minimum wage. This is the case the Department of Social Protection publishes, which makes it a useful arithmetic check.</p>
+  <ol class="g-step">
+    <li><b>Employee.</b> €29,432 × 1.5% = <b>€441.48</b> a year, or €8.49 a week.</li>
+    <li><b>Employer.</b> The same 1.5% = <b>€441.48</b>.</li>
+    <li><b>State.</b> 0.5% = <b>€147.16</b> a year, or €2.83 a week.</li>
+    <li><b>Total going into the account.</b> <b>€1,030.12</b> a year — €19.81 a week, exactly the figure in the Department's release.</li>
+  </ol>
+  <p>The cost to the employee is €8.49 a week out of net pay; the account receives €19.81. That 2.33-to-1 ratio is the whole argument for the scheme, and it is why the €3-becomes-€7 line appears in every government explainer.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Case 2 — €50,000 at age 30</h2>
+  <ol class="g-step">
+    <li><b>Employee.</b> €750 a year, €62.50 a month.</li>
+    <li><b>Employer.</b> €750.</li>
+    <li><b>State.</b> €250.</li>
+    <li><b>Total.</b> <b>€1,750</b> a year into the account for €750 out of the employee's pay.</li>
+  </ol>
+  <p>Projected to age 66 with 2% salary growth, a 4% annual return and 2% inflation, the pot reaches about <b>€579,983</b> in future money, or <b>€284,321</b> in today's money. The gap between those two numbers is the reason a projection without an inflation assumption is close to meaningless: 36 years at 2% roughly halves the purchasing power.</p>
+  <div class="g-note"><b>Why the pot is not simply 36 × €1,750.</b> The rate bands rise to 3%, 4.5% and 6% over the years, so later contributions are much larger than the first ones. In this projection the employee's own contributions over the full period are far above €750 a year — the €1,750 figure is only the 2026 level.</div>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Case 3 — €90,000 and the €80,000 cap</h2>
+  <ol class="g-step">
+    <li><b>Contributory pay.</b> The cap is €80,000, so contributions are calculated on €80,000, not €90,000.</li>
+    <li><b>Employee.</b> €80,000 × 1.5% = <b>€1,200</b>.</li>
+    <li><b>Employer.</b> €1,200.</li>
+    <li><b>State.</b> €400.</li>
+    <li><b>Total.</b> <b>€2,800</b> a year.</li>
+  </ol>
+  <p>The cap is applied to pay as reported, so the year's total is usually slightly more than this: contributions are taken on the full amount of the pay period in which the €80,000 threshold is crossed, and stop only from the next period. For a monthly-paid employee on €90,000 that means one extra month of contributions — about €300 more across the three parties — and no refund of the excess.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Case 4 — age 23 on €45,000: the longest run</h2>
+  <ol class="g-step">
+    <li><b>2026 contributions.</b> Employee €675, employer €675, State €225 — €1,575 in total.</li>
+    <li><b>Projection to 66.</b> About <b>€788,747</b> in future money, <b>€336,612</b> in today's money, under the same assumptions.</li>
+    <li><b>What drives the difference from Case 2.</b> Two more years of contributions and, more importantly, two more years of compounding at the start, when the fund is small and the growth has the longest time to run.</li>
+  </ol>
+  <p>Four decades of contributions is also four decades of rate increases: by 2035 the employee is paying 6%, not 1.5%. Someone who joins at 23 will spend most of their working life in the higher bands, which is why the projection is much more sensitive to the return assumption than to the starting salary.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>The four cases in one table</h2>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Case</th><th class="r">Employee / yr</th><th class="r">Employer / yr</th><th class="r">State / yr</th><th class="r">Total / yr</th><th class="r">Weekly total</th></tr></thead>
+    <tbody>
+      <tr><td>€29,432, age 25</td><td class="r">441.48</td><td class="r">441.48</td><td class="r">147.16</td><td class="r">1,030.12</td><td class="r">19.81</td></tr>
+      <tr><td>€50,000, age 30</td><td class="r">750.00</td><td class="r">750.00</td><td class="r">250.00</td><td class="r">1,750.00</td><td class="r">33.65</td></tr>
+      <tr><td>€90,000, age 40 (capped)</td><td class="r">1,200.00</td><td class="r">1,200.00</td><td class="r">400.00</td><td class="r">2,800.00</td><td class="r">53.85</td></tr>
+      <tr><td>€45,000, age 23</td><td class="r">675.00</td><td class="r">675.00</td><td class="r">225.00</td><td class="r">1,575.00</td><td class="r">30.29</td></tr>
+    </tbody>
+  </table></div>
+  <p class="g-small">All amounts in euro at 2026 rates (1.5% / 1.5% / 0.5%). The €90,000 case uses the €80,000 cap and excludes the extra pay period in which the threshold is crossed.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Projections, and what they are worth</h2>
+  <p>The projected pots in this page all use 2% salary growth, a 4% annual return, 2% inflation and the scheme's current fee assumptions. Change the return to 2% and the 30-year-old's pot falls by roughly a third; change it to 6% and it rises by more than half. That sensitivity is not a flaw in the calculator — it is the honest answer to a question about 36 years from now.</p>
+  <p>What is not uncertain is the 2026 contribution: €19.81 a week for the minimum-wage worker, €33.65 for someone on €50,000, €53.85 at the cap. Those are the numbers to check against the payslip.</p>
+  <p>Run your own salary in the <a href="./">calculator</a>, and read the <a href="./myfuturefund-guide.html">guide</a> for eligibility and the cap mechanics.</p>
+</section>
+</div>
+</main>
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>FutureFund Lab IE</h4>
+        <p class="foot-note">Free, browser-only calculators for Irish employees and payroll teams. No accounts, no uploads.</p>
+      </div>
+      <div>
+        <h4>On this page</h4>
+        <ul>
+          <li><a href="#calc">MyFutureFund calculator</a></li>
+          <li><a href="#rates">Rate ladder 2026–2035</a></li>
+          <li><a href="#rules">Opt-out and employer rules</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More from the lab</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/">All tools</a></li>
+          <li><a href="https://rulecalc.io/b2b-calc/">B2B Calc Lab</a></li>
+          <li><a href="https://rulecalc.io/in-calc/">TaxYear Lab IN</a></li>
+          <li><a href="https://rulecalc.io/ca-calc/">Maple STR Lab</a></li>
+          <li><a href="https://7118239603124.gumroad.com/" rel="noopener sponsored">Gumroad store</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 FutureFund Lab IE. General information only — not pension, tax or financial advice. Rates checked 4 December 2026 against MyFutureFund and Department of Social Protection publications. <a href="https://rulecalc.io/privacy.html">Privacy</a> · <a href="privacy.html">Site privacy</a></p>
+  </div>
+  <nav class="rc-legal" data-rc-legal="1" aria-label="Site information" style="margin:18px 0 0;padding-top:12px;font-size:13.5px;line-height:1.9"><a href="https://rulecalc.io/en/about.html">About</a> &middot; <a href="https://rulecalc.io/en/terms.html">Terms</a> &middot; <a href="https://rulecalc.io/en/contact.html">Contact</a></nav>
+</footer>
+</body>
+</html>
